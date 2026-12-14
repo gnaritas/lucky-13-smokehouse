@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lucky-13-smokehouse-demo.up.railway.app/sitemap.xml

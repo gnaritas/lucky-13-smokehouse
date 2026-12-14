@@ -1,0 +1,9 @@
+{
+  "name": "lucky-13-smokehouse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lucky 13 Smokehouse — low & slow BBQ, 900 Broad St, Johnstown, PA 15906 (websites lane)",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js" }
+}
