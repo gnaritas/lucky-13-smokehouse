@@ -1,0 +1,62 @@
+{
+ "slug": "lucky-13-smokehouse",
+ "biz": "Lucky 13 Smokehouse",
+ "detail_name": "Lucky 13 Smokehouse",
+ "matched_name": "Lucky 13 Smokehouse",
+ "matched_addr": "900 Broad St, Johnstown, PA 15906",
+ "fid": "0x89cb1700501d0c3d:0x94ff636fc51d39e1",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-14T12:51:06-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdM1mNU8-ArE1M9CSUPZ1s2iHfb0MWm6Jez8qTLcuqj8P45XOa_oNdjadwCb2Ipi5CCEVItVstRd7bLQWwMIfPRJ-QymH9y6i7qNS_VRBvxczqPPxDupWAjR0AlAtVhhQLnTMd1C8OSFtfh=w900-h675-p-k-no",
+   "bytes": 147704,
+   "w": 900,
+   "h": 675,
+   "sha256": "234d45c9f7d14762"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4I6so2DtfPy-FIMsyYv7g23NRohWgCKYSnAlAPzolgeCLph-vhnnZKDda9QF0-1Jh78-niQTLapQv1OLwwAh9f1q6aA6ZEwxRfKp9_Rkzire9IDHAwR2vSui6PF1vv1XApkWyaYam6Y1F=w900-h675-p-k-no",
+   "bytes": 316982,
+   "w": 900,
+   "h": 675,
+   "sha256": "ef911eb32ebb975e"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfBIg4TRJA1tkWIFC_TYTaV4ZxAtRTBitlQ9OAaYzD9PFdbHRVBc1iygwzB5n8x3Prwf2dmdf0rmShlZv5sVrF_dMghptf3A4AKbXv9HnmkYHneBBdZlQibrYxq-pJQBHAXGppBEAzOzvzD=w900-h675-p-k-no",
+   "bytes": 146394,
+   "w": 900,
+   "h": 675,
+   "sha256": "4b4897617218970f"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTeUV_XK8_IZo8PwFFrWI1ym-F0K6LluTkbh3Popx3-TRGLXxKhP7FKbrmDTUN8v3d4t-95WgtFJHLN1NdqY-QhNJ8KHH0rwolk310a0bpbtIWibig58_4EDuznmTjyC3t0RjW0neIbCkM=w900-h675-p-k-no",
+   "bytes": 77069,
+   "w": 900,
+   "h": 675,
+   "sha256": "b8294f7b0656e332"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeD7hdygijJnRvXWa2sfg-oRgHRpSPVKEFUJUCKkXXNKkQdq6u2yVuOROjE7PFSd0vuLc3BTDMw7gbVRVXIOaZkWKnkJ7PjEKdf3PM8pIpEGXa-_-kU2vVvn6b-NMWiJCeGFebwZ-mBmfyV=w900-h675-p-k-no",
+   "bytes": 76645,
+   "w": 900,
+   "h": 675,
+   "sha256": "96c2542f86b1cffb"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3TrVs5OTtB_iLH1Ivi82bbuzCsAQHeYCLx5hteZ6pNEbo45AI-5DiMFYQkYxk6UUXQA2mWaMja_rvS3fkmzscX87GoluEovQyStHJUROdCSFiXPOWAZ8l1nVIHDpGIauLtsiZRMqUNIWm=w900-h675-p-k-no",
+   "bytes": 198232,
+   "w": 900,
+   "h": 675,
+   "sha256": "f148a58a14e998ae"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
